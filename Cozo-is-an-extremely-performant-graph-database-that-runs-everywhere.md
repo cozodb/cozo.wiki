@@ -5,7 +5,7 @@
 * You can choose from RocksDB, SQLite and purely in-memory storage backends, with different trade-offs.
 * On a 2020 Mac Mini with the RocksDB persistent storage engine:
   * Running OLTP queries for a relation with 1.6M rows, you can expect around 100K QPS (queries per second) for mixed read/write/update transactional queries, and more than 250K QPS for read-only queries, with database peak memory usage around 50MB.
-  * Speed for backup or restore is around 1M rows per second, and is insensitive to data size.
+  * Speed for backup is around 1M rows per second, and is insensitive to data size.
   * For OLAP queries, it takes around 1 second (within a factor of 2, depending on the exact operations) to scan a table with 1.6M rows. The time a query takes scales roughly with the number of rows the query touches, with memory usage determined mainly by the size of the return set.
   * The Pagerank algorithm completes in around 50ms for a graph with 10K vertices and 120K edges, around 1 second for a graph with 100K vertices and 1.7M edges, and around 30 seconds for a graph with 1.6M vertices and 32M edges.
 
@@ -256,10 +256,9 @@ How fast is restoring from a backup?
 
 ![Restore](./restore_rps.svg)
 
-For RocksDB-backend, this is around a million raw rows per second on a Mac Mini, and half of that on a Linux server with really bad SSD.
-The numbers for mem backend is of course higher still, but it doesn't scale as well as RocksDB. We have shown the numbers
-for restoring into the SQLite-backend for comparison, but you would _never_ want to do this: just copy the backup file over 
-(or use it directly if you don't intend to write any data)! So "restoring" into an SQLite-based database is actually the fastest of all.
+This is the only benchmark where RocksDB performs the worst, with 400K raw rows per second.
+Restoring into the SQLite-backend is fast, but in fact you can be faster still: just copy the backup file over 
+(or use it directly if you don't intend to write any data)!
 
 The memory usage:
 
