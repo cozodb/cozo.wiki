@@ -1,4 +1,4 @@
-TL;DR:
+### TL;DR
 
 * Cozo now runs on Linux, MacOS, Windows, iOS, Android, and in web browsers.
 * You can use Cozo in embedded mode with Python, JavaScript, Rust, C, Java, Swift, Golang, among others.
@@ -8,6 +8,8 @@ TL;DR:
   * Speed for backup or restore is around 1M rows per second, and is insensitive to data size.
   * For OLAP queries, it takes around 1 second (within a factor of 2, depending on the exact operations) to scan a table with 1.6M rows. The time a query takes scales roughly with the number of rows the query touches, with memory usage determined mainly by the size of the return set.
   * The Pagerank algorithm completes in around 50ms for a graph with 10K vertices and 120K edges, around 1 second for a graph with 100K vertices and 1.7M edges, and around 30 seconds for a graph with 1.6M vertices and 32M edges.
+
+## A new version for Cozo
 
 About one month ago we released Cozo 0.1 to the world. 
 It gathered a lot of attention by its unique combination of being an **embeddable** database, 
@@ -149,7 +151,7 @@ you can turn to make it much more performant for certain workloads (the easiest 
 more memory, which helps when dealing with large datasets), but we expect most users _not_ to be experts
 in such optimizations.
 
-You can download the complete result of the benchmarks as a spreadsheet [here](...) to do your own
+You can download the complete result of the benchmarks as a spreadsheet [here](./cozo perf.xlsx) to do your own
 analysis.
 
 ### Loading data
