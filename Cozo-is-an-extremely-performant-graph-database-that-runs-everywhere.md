@@ -151,7 +151,7 @@ you can turn to make it much more performant for certain workloads (the easiest 
 more memory, which helps when dealing with large datasets), but we expect most users _not_ to be experts
 in such optimizations.
 
-You can download the complete result of the benchmarks as a spreadsheet [here](./cozo perf.xlsx) to do your own
+You can download the complete result of the benchmarks as a spreadsheet [here](./cozo_perf.xlsx) to do your own
 analysis.
 
 ### Loading data
