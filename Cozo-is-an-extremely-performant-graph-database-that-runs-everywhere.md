@@ -1,3 +1,5 @@
+This note accompanies the v0.3 release of the [Cozo database](https://github.com/cozodb/cozo).
+
 ### TL;DR
 
 * Cozo now runs on Linux, MacOS, Windows, iOS, Android, and in web browsers.
@@ -151,7 +153,7 @@ you can turn to make it much more performant for certain workloads (the easiest 
 more memory, which helps when dealing with large datasets), but we expect most users _not_ to be experts
 in such optimizations.
 
-You can download the complete result of the benchmarks as a spreadsheet [here](./cozo_perf.xlsx) to do your own
+You can download the complete result of the benchmarks as a spreadsheet [here](https://github.com/cozodb/cozo-docs/raw/main/resources/cozo_perf.xlsx) to do your own
 analysis.
 
 ### Loading data
@@ -229,7 +231,7 @@ This actually measures the size of the whole dataset as the mem backend can only
 As we can see Apple's OS somehow uses memory more efficiently.
 For almost everything we do in this benchmark, the memory usage of the mem backend is very similar to this,
 so we will not show memory usage of the mem backend before. If you are interested nonetheless, 
-you can look at the raw data in the spreadsheet.
+you can look at the raw data in the [spreadsheet](https://github.com/cozodb/cozo-docs/raw/main/resources/cozo_perf.xlsx).
 
 #### Backup
 
@@ -355,7 +357,7 @@ Of course in realistic situations you would expect read, write and update
 to occur concurrently. We won't show the details here, but the conclusion is that 
 in such cases, the RocksDB backend doesn't really care if the queries are reads,
 writes or updates, whereas any amount of writes kills SQLite.
-If you want the details, you can find them in the spreadsheet.
+If you want the details, you can find them in the [spreadsheet](https://github.com/cozodb/cozo-docs/raw/main/resources/cozo_perf.xlsx).
 
 If SQLite performs so badly at writes, why include it at all?
 Well, its performance is still acceptable if you are using it
