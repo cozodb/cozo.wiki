@@ -214,7 +214,7 @@ Here RocksDB performs well, especially for scaling: the decrease in raw rows per
 datasets is very small. And it is always within a factor of three for the mem backend which does not
 persist data at all.
 
-Some of you may say that this is not fair for the SQLite backend, since with some additional tricks and more clever batching, you can get higher numbers for SQLite. Well, we are testing for simple-minded out-of-box performance, and the fact is that with tuning, the RocksDB performance can be increased even more drastically.
+Some of you may say that this is not fair for the SQLite backend, since with some additional tricks and more clever batching, you can get higher numbers for SQLite. Well, we are testing for simple-minded out-of-box performance, and the fact is that with [tuning](https://github.com/cozodb/cozo#tuning-the-rocksdb-backend-for-cozo), the RocksDB performance can be increased even more drastically.
 
 How much memory does the database use during the import process? We will show the peak memory usage as reported by the system:
 
