@@ -1,4 +1,4 @@
-This note accompanies the v0.3 release of the [Cozo database](https://github.com/cozodb/cozo).
+This note accompanies the v0.3 release of the [Cozo database](https://github.com/cozodb/cozo). Published on 20 December 2022.
 
 ### TL;DR
 
