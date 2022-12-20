@@ -101,7 +101,7 @@ If you have servers that have newer hardware, you can probably expect much bette
 
 We will be running Cozo [embedded in Rust](https://github.com/cozodb/cozo/blob/dev/cozo-core/benches/pokec.rs) 
 (in fact, we will take advantage of Rust's built-in benchmark tools). As it is embedded, we will 
-use a different number of concurrent threads to run Cozo to see how a particular task scales with the number of processors.
+use different numbers of concurrent threads to run Cozo to see how a particular task scales with the number of processors.
 Embedding Cozo in Rust is the fastest way to run Cozo and if your use case involves embedding in another language
 such as Python, there will be overheads due to Python itself. Still, if for similar tasks as recorded here
 you experience orders of magnitude worse performance, please let us know since it could be an environment-related bug.
