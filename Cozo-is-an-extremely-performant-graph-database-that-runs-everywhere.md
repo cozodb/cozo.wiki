@@ -1,3 +1,7 @@
+Note: this and similar notes have been moved to the [docs site](https://docs.cozodb.org/en/latest/release.html): please read it there instead.
+We leave the old copy here since
+links to this URL might still be used.
+
 This note accompanies the v0.3 release of the [Cozo database](https://github.com/cozodb/cozo). Published on 20 December 2022.
 
 ### TL;DR
