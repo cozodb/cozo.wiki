@@ -1,1 +1,1 @@
-This note havs been moved to the [docs site](https://docs.cozodb.org/en/latest/release.html).
+This note havs been moved to the [docs site](https://docs.cozodb.org/en/latest/releases/v0.3.html).
